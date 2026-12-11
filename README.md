@@ -1,6 +1,6 @@
 # Club cybersécurité
 
-Bienvenue dans le dépôt du club cybersécurité.
+Bienvenue au club des passionnés du numérique.
 
 ## Objectif
 
